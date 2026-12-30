@@ -1,0 +1,128 @@
+@media (max-width: 1279px) {
+  .sidebar {
+    width: 80px;
+    padding: 20px 12px;
+    align-items: center;
+  }
+
+  .brand-text,
+  .nav-item span,
+  .quick-actions p,
+  .action-btn span:not(.action-icon) {
+    display: none;
+  }
+
+  .brand {
+    padding: 0;
+    justify-content: center;
+  }
+
+  .brand-logo {
+    width: 44px;
+    height: 44px;
+    padding: 10px;
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 12px;
+  }
+
+  .action-btn {
+    justify-content: center;
+    padding: 8px;
+  }
+
+  .main-content {
+    margin-right: 80px;
+  }
+
+  .bottom-col-middle {
+    display: contents;
+  }
+
+  .income-vs-expense {
+    grid-area: inc;
+  }
+  .account-summary {
+    grid-area: acc;
+  }
+
+  .dashboard-grid {
+    grid-template-areas:
+      "kpi1   kpi1   kpi1   kpi1   kpi2   kpi2   kpi2   kpi2   kpi3   kpi3   kpi3   kpi3"
+      "inc    inc    inc    inc    inc    inc    act    act    act    act    act    act"
+      "tx     tx     tx     tx     tx     tx     tx     tx     tx     tx     tx     tx"
+      "acc    acc    acc    acc    acc    acc    bills  bills  bills  bills  bills  bills"
+      "budget budget budget budget budget budget pay    pay    pay    pay    pay    pay";
+  }
+}
+
+/* ----------------------------------------------------------------------------------- */
+
+@media (max-width: 767px) {
+  .sidebar {
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+    padding: 10px 16px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-left: none;
+    border-bottom: 1px solid #e5e7eb;
+    overflow-x: auto;
+    overflow-y: hidden;
+    z-index: 100;
+  }
+
+  .brand,
+  .quick-actions {
+    display: none;
+  }
+
+  .nav-menu {
+    flex-direction: row;
+    gap: 6px;
+    width: 100%;
+    justify-content: space-around;
+  }
+
+  .nav-item {
+    padding: 8px 10px;
+  }
+
+  .main-content {
+    margin-right: 0;
+    padding: 76px 14px 20px;
+  }
+
+  .top-bar {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "kpi1"
+      "kpi2"
+      "kpi3"
+      "act"
+      "tx"
+      "bills"
+      "budget"
+      "inc"
+      "acc"
+      "pay";
+  }
+
+  .bottom-col-right,
+  .bottom-col-middle {
+    display: contents;
+  }
+}
